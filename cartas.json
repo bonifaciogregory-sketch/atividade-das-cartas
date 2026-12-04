@@ -1,0 +1,56 @@
+[
+  {
+    "nome": "CR7",
+    "imagem": "./cr7.jpg",
+    "descricao": "SIUU.",
+    "chute": 9,
+    "drible": 6,
+    "defesa": 5,
+    "raridade": "Lendária"
+  },
+  {
+    "nome": "Messi",
+    "imagem": "./images (1).jpg",
+    "descricao": "Por muitos considerado o melhor de todos",
+    "chute": 9,
+    "drible": 8,
+    "defesa": 4,
+    "raridade": "Rara"
+  },
+  {
+    "nome": "Neymar",
+    "imagem": "./neymar.jpg",
+    "descricao": "O melhor BR dessa geração.",
+    "chute": 8,
+    "drible": 9,
+    "defesa": 10,
+    "raridade": "Rara"
+  },
+  {
+    "nome": "Kross",
+    "imagem": "./kross.jpg",
+    "descricao": "Um dos melhores meio-campistas da história",
+    "chute": 7,
+    "drible": 8,
+    "defesa": 6,
+    "raridade": "Comum"
+  },
+  {
+    "nome": "Kimmich",
+    "imagem": "./kimmich.jpg",
+    "descricao": "Kimmich mentality",
+    "chute": 7,
+    "drible": 6,
+    "defesa": 8,
+    "raridade": "Comum"
+  },
+  {
+    "nome": "Caça Rato",
+    "imagem": "./images.jpg",
+    "descricao": "O GOAT",
+    "chute": 9,
+    "drible": 9,
+    "defesa": 9,
+    "raridade": "Rara"
+  }
+]

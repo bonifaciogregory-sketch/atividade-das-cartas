@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jogo de cartas inspirado nas regras do Super Trunfo.">
+    <title>Super Trunfo de Futebol</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <header class="cabecalho">
+        <p class="sobretitulo">Duelo de atributos</p>
+        <h1>Super Trunfo de Futebol</h1>
+        <p>Escolha sua carta, selecione um atributo e vença o computador.</p>
+    </header>
+
+    <main>
+        <section class="placar" aria-label="Placar">
+            <p>Você <strong id="pontosJogador">0</strong></p>
+            <span aria-hidden="true">×</span>
+            <p>Computador <strong id="pontosComputador">0</strong></p>
+        </section>
+
+        <p id="instrucao" class="instrucao" aria-live="polite">Aguardando as cartas...</p>
+        <p id="carregamento" class="carregamento">Carregando cartas...</p>
+        <section id="cartas" class="cartas" aria-label="Suas cartas"></section>
+
+        <section class="historico" aria-labelledby="tituloResultados">
+            <div class="historico-cabecalho">
+                <h2 id="tituloResultados">Últimas rodadas</h2>
+                <button id="reiniciar" type="button">Reiniciar placar</button>
+            </div>
+            <div id="resultados" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

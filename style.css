@@ -1,0 +1,296 @@
+:root {
+    color-scheme: dark;
+    --fundo: #10152a;
+    --painel: #1b2340;
+    --painel-claro: #263254;
+    --texto: #f4f2e9;
+    --texto-suave: #b7c1d9;
+    --ouro: #f3c969;
+    --tinta: #202034;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px 56px;
+    background:
+        radial-gradient(ellipse at 50% -20%, #34436e 0, transparent 55%),
+        var(--fundo);
+    color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.5;
+}
+
+.cabecalho {
+    text-align: center;
+}
+
+.sobretitulo {
+    margin: 0;
+    color: var(--ouro);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 4px 0;
+    color: var(--ouro);
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.cabecalho > p:last-child {
+    margin: 0;
+    color: var(--texto-suave);
+}
+
+.placar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin: 26px auto 16px;
+    padding: 12px 20px;
+    width: fit-content;
+    border: 1px solid #ffffff20;
+    border-radius: 14px;
+    background: var(--painel);
+}
+
+.placar p {
+    margin: 0;
+    color: var(--texto-suave);
+}
+
+.placar strong {
+    margin-left: 6px;
+    color: var(--ouro);
+    font-size: 1.35rem;
+}
+
+.placar > span {
+    color: var(--texto-suave);
+    font-weight: 700;
+}
+
+.instrucao {
+    min-height: 1.6em;
+    margin: 18px 0;
+    color: var(--texto);
+    font-size: 1.05rem;
+    font-weight: 650;
+    text-align: center;
+}
+
+.carregamento {
+    color: var(--texto-suave);
+    font-style: italic;
+    text-align: center;
+}
+
+.carregamento[hidden] {
+    display: none;
+}
+
+.cartas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin: 22px 0 36px;
+}
+
+.carta {
+    padding: 14px;
+    border: 2px solid #777f91;
+    border-top-width: 6px;
+    border-radius: 14px;
+    background: #e9e3d2;
+    color: var(--tinta);
+    box-shadow: 0 8px 20px #0003;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.carta.comum {
+    border-color: #9c9688;
+}
+
+.carta.rara {
+    border-color: #45a5d6;
+}
+
+.carta.lendaria {
+    border-color: #e0ad35;
+}
+
+.carta.selecionada {
+    transform: translateY(-5px);
+    box-shadow: 0 0 0 3px var(--ouro), 0 12px 26px #0005;
+}
+
+.carta h2 {
+    margin: 0 0 10px;
+    color: var(--tinta);
+    font-size: 1.25rem;
+}
+
+.carta img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    background: #d3c8ae;
+    object-fit: cover;
+}
+
+.carta img.imagem-indisponivel {
+    display: grid;
+    place-items: center;
+    color: #595345;
+    font-size: 0.9rem;
+}
+
+.descricao {
+    min-height: 2.8em;
+    margin: 6px 0;
+    font-size: 0.9rem;
+}
+
+.raridade {
+    margin: 8px 0;
+    color: #51472f;
+    font-size: 0.78rem;
+    font-weight: 750;
+    text-transform: uppercase;
+}
+
+button {
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: filter 120ms ease, transform 120ms ease;
+}
+
+button:hover {
+    filter: brightness(1.08);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.selecionar-carta {
+    width: 100%;
+    padding: 9px 12px;
+    background: var(--painel-claro);
+    color: white;
+}
+
+.selecionada .selecionar-carta {
+    background: #d4a638;
+    color: #211a0d;
+}
+
+.atributos {
+    display: grid;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.atributos p {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 750;
+}
+
+.atributo {
+    padding: 8px 10px;
+    background: #d4d8e2;
+    color: var(--tinta);
+    text-align: left;
+}
+
+.atributo:hover {
+    background: var(--ouro);
+}
+
+.historico {
+    padding: 18px;
+    border: 1px solid #ffffff20;
+    border-radius: 14px;
+    background: var(--painel);
+}
+
+.historico-cabecalho {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.historico h2 {
+    margin: 0;
+    color: var(--ouro);
+    font-size: 1.2rem;
+}
+
+#reiniciar {
+    padding: 8px 12px;
+    background: var(--ouro);
+    color: var(--tinta);
+}
+
+#resultados p {
+    margin: 8px 0;
+    color: var(--texto-suave);
+}
+
+#resultados .vitoria {
+    color: var(--ouro);
+}
+
+#resultados .derrota {
+    color: #ff9a93;
+}
+
+#resultados .empate {
+    color: #9fc9f7;
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 24px 14px 40px;
+    }
+
+    .placar {
+        gap: 12px;
+        padding: 10px 12px;
+    }
+
+    .cartas {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
